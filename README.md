@@ -178,6 +178,10 @@ npm run build
 
 Tests cover schema construction, entity attribution, URL resolution, meta generation, and the audit's detection of empty SPA shells, invalid JSON-LD, and missing head tags.
 
+## Hosted / commercial
+
+From the same author. [Axis' Iliad](https://iliad.trustfabric.ai) turns any codebase into agent-ready artifacts (AGENTS.md, CLAUDE.md, .cursorrules, MCP configs; 152 generators). Pricing: [https://iliad.trustfabric.ai/pricing](https://iliad.trustfabric.ai/pricing).
+
 ## License
 
 MIT
